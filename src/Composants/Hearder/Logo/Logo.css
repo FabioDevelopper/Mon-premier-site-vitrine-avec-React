@@ -1,0 +1,10 @@
+.logo{
+    height: 50px;
+    width: 50px;
+    background-color: gray;
+    border-radius: 100%;
+}
+.logodiv{
+    padding: 5px;
+    margin: 0px 10px;
+}

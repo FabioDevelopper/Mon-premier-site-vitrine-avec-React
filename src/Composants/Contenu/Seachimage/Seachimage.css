@@ -1,0 +1,33 @@
+.prefet{
+    
+    height: 350px;
+    border-radius: 20px;
+    margin-top: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+.prefet:hover{
+    
+    transition: 3s ease-out;
+    box-shadow: 10px 10px 10px  rgba(0, 0, 255, 0.228);
+
+
+}
+.mypiture{
+        height: 250px;
+        width: 300px;
+        border-radius: 20px;}
+.mypiture:hover{
+        transform: scale(1.5);
+        transition: 2s ease;
+        opacity: 0.2;}
+.loveicon :nth-child(1):hover{
+    color: red;
+    cursor: pointer;
+}
+.photo{
+    max-width:300px ;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
