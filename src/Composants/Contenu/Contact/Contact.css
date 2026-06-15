@@ -1,0 +1,36 @@
+.form-cart{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--colorprefect);
+    border: 1px solid rgba(0, 0, 0, 0.371);
+    padding: 5px 10px;
+
+    
+}
+
+
+.formulaire #name, #email, #text {
+    height: 35px;
+    border-radius: 10px;
+    outline: none;
+    padding: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.371);
+    
+}
+.formulaire{
+    display: flex;
+    flex-direction: column;
+    padding: 5px  rgba(0, 0, 0, 0.371) ;
+    
+
+}
+.formulaire  #message{
+    max-height: 150px;
+    min-height: 100px;
+    border: 1px solid;
+    resize: vertical;
+    border-radius: 15px;
+    padding: 5px 20px;
+
+}
+

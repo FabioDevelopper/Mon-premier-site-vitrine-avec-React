@@ -6,6 +6,7 @@ import Allcompteur from './Composants/Compteur/Compteurs/Allcompteur'
 import Accueil from './Composants/Contenu/Sectionbienvenue/Accueil'
 import Seachimage from './Composants/Contenu/Seachimage/Seachimage'
 import Apropos from './Composants/Contenu/Apropos/Apropos'
+import Contact from './Composants/Contenu/Contact/Contact'
 
 function App() {
  
@@ -18,6 +19,7 @@ function App() {
       <Seachimage/> 
       <Apropos/>
       <Allcompteur/>
+      <Contact/>
       <Footer/>
        
 
